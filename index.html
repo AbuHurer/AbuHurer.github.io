@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Unbounded:wght@700;800&display=swap">
+<title>Mohammed Abu Hurer | Software & ML Engineer</title>
+<meta name="description" content="Portfolio of Mohammed Abu Hurer, Software Engineer and AI/ML developer.">
+<style>
+:root{--bg:#000;--fg:#e9f5ee;--mut:#8fa89a;--glass:rgba(61,255,143,.05);--gb:rgba(61,255,143,.22);--hi:rgba(61,255,143,.3);--sh:rgba(0,0,0,.8);--sheen:rgba(61,255,143,.18);--c1:#1f9d55;--c2:#eafff2;--c3:#3dff8f;--pbg:linear-gradient(120deg,#1f9d55,#3dff8f);--pfg:#00140a;--rgb:61,255,143;--bo:.28}
+:root[data-theme=light]{--bg:#f2f8f4;--fg:#06130b;--mut:#4a5f54;--glass:rgba(255,255,255,.6);--gb:rgba(10,143,69,.28);--hi:#fff;--sh:rgba(6,19,11,.3);--sheen:rgba(255,255,255,.9);--c1:#06361c;--c2:#0a8f45;--c3:#1fdc78;--pbg:#06130b;--pfg:#3dff8f;--rgb:10,143,69;--bo:.4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:300 17px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--c1);outline-offset:3px}
+.w{max-width:1100px;margin:auto;padding:0 24px}
+.bl{position:fixed;z-index:-1;width:46vmax;height:46vmax;filter:blur(70px);opacity:var(--bo);pointer-events:none;animation:m 22s ease-in-out infinite}
+.bl:nth-child(1){background:#00c853;top:-12vmax;left:-10vmax}
+.bl:nth-child(2){background:#00e676;right:-14vmax;top:30vh;animation-delay:-8s}
+.bl:nth-child(3){background:#0a7a45;bottom:-16vmax;left:25vw;animation-delay:-15s}
+@keyframes m{0%,100%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%;transform:translate(0,0) rotate(0)}50%{border-radius:30% 60% 70% 40%/50% 60% 30% 60%;transform:translate(6vw,5vh) rotate(90deg)}}
+header,.card,.btn,#t,.stats div{background:var(--glass);border:1px solid var(--gb);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 0 var(--hi),0 24px 50px -28px var(--sh)}
+.card,.btn{position:relative;overflow:hidden}
+.card::before,.btn::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,var(--sheen) 50%,transparent 65%);transform:translateX(-130%);transition:transform .9s}
+.card:hover::before,.btn:hover::before{transform:translateX(130%)}
+header{position:sticky;top:12px;z-index:9;margin:12px auto 0;max-width:1052px;width:calc(100% - 24px);border-radius:99px}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 22px}
+nav b{font-weight:500}
+nav ul{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--mut)}
+nav a:hover{color:var(--fg)}
+#t{color:var(--fg);border-radius:99px;padding:7px 16px;cursor:pointer;font:inherit;font-size:14px}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;font-weight:500;font-size:15px;transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.p{background:var(--pbg);color:var(--pfg);border-color:transparent}
+.hero{position:relative;padding:96px 0 72px;text-align:center}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.6;pointer-events:none}
+h1{font:800 clamp(38px,9vw,104px)/1.05 Unbounded,"DM Sans",system-ui,sans-serif;letter-spacing:-.02em;background:linear-gradient(100deg,var(--c1) 20%,var(--c2) 40%,var(--c3) 50%,var(--c2) 60%,var(--c1) 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-reflect:below -.12em linear-gradient(transparent 50%,rgba(255,255,255,.3));animation:s 7s linear infinite}
+@keyframes s{to{background-position:-250% 0}}
+.hero p{max-width:560px;margin:72px auto 0;color:var(--mut);font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .row{justify-content:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:56px}
+.stats div{border-radius:24px;padding:20px 12px}
+.stats b{display:block;font:700 28px Unbounded,"DM Sans",sans-serif}
+.stats span{color:var(--mut);font-size:14px}
+section{padding:64px 0}
+.lead{max-width:720px;color:var(--mut);font-size:18px;margin:-12px 0 28px}
+h2{font:700 clamp(26px,4vw,40px)/1.2 Unbounded,"DM Sans",sans-serif;letter-spacing:-.02em;margin-bottom:32px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:border-radius .6s,transform .4s}
+a.card:hover{border-radius:48px 14px 48px 14px;transform:translateY(-4px)}
+.card h3{font-weight:500;font-size:21px}
+.card p,.card li{color:var(--mut);font-size:15px}
+.card ul{padding-left:18px}
+.job{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.job small{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.chips span{font-size:13px;border:1px solid var(--gb);border-radius:99px;padding:3px 12px;color:var(--mut)}
+footer{padding:40px 0;color:var(--mut);font-size:14px;text-align:center}
+@media(max-width:640px){nav ul{display:none}.hero{padding:64px 0 48px}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*,::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bl"></div><div class="bl"></div><div class="bl"></div>
+<header><div class="w"><nav>
+<b>Abu Hurer</b>
+<ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+<button id="t" aria-label="Toggle theme">Light</button>
+</nav></div></header>
+
+<main class="w">
+<div class="hero">
+<canvas id="nn"></canvas>
+<h1>Mohammed<br>Abu Hurer</h1>
+<p>Software engineer and AI/ML developer with a commercial background. I build Python APIs and machine learning systems, and I bring years of retail management, supplier negotiation and client handling, so I’m as comfortable talking to customers as I am writing code.</p>
+<div class="row">
+<a class="btn p" href="#projects">View projects</a>
+<a class="btn" href="assets/resume-it.pdf" download>Resume (IT)</a>
+<a class="btn" href="assets/resume-non-it.pdf" download>Resume (Non-IT)</a>
+</div>
+<div class="stats">
+<div><b>60%</b><span>faster clinical screening</span></div>
+<div><b>6,000+</b><span>medical images processed</span></div>
+<div><b>3,000+</b><span>automated test cases</span></div>
+<div><b>8.5</b><span>CGPA, B.E. CSE (AI)</span></div>
+</div>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<p class="lead" style="margin:0">B.E. in Computer Science &amp; Engineering (AI) from Maharaja Institute of Technology Mysore, 2026, plus years running a family retail business: purchasing, supplier negotiation, credit control and customer relationships. I work across computer vision and predictive analytics with Django, FastAPI, SQL, Docker and Git, and I can explain the result to a client in plain terms.</p>
+</section>
+
+<section id="work">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card"><div class="job"><h3>Full Stack Developer Intern</h3><small>11/2025 – 10/2026</small></div><p>Dhee Coding Labs · Bengaluru</p>
+<ul><li>Lowered inference latency by optimizing Django and FastAPI endpoints serving deep learning models.</li><li>Built OpenCV and NumPy pipelines preparing 6,000+ medical images for training.</li><li>Resolved 5 critical backend defects, validated with 3,000+ automated tests.</li></ul></div>
+<div class="card"><div class="job"><h3>Freelance Developer</h3><small>08/2024 – Present</small></div><p>Remote AI Talent · Bengaluru</p>
+<ul><li>Cut clinical screening time by 60% by deploying a ResNet/DenseNet CNN ensemble into live Django production.</li><li>Reduced data-entry discrepancies by 40% with an automated inventory system.</li><li>Designed and integration-tested REST APIs for concurrent stock transactions.</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Selected Projects</h2>
+<div class="grid">
+<a class="card" href="https://github.com/AbuHurer/Octanepulse_AI" target="_blank" rel="noopener"><h3>OctanePulse-AI</h3><p>UFC fight prediction platform. ML classifier trained on 8,600+ MMA bouts reaching 76% accuracy, served through a containerized FastAPI API with an interactive Streamlit dashboard.</p><div class="chips"><span>Python</span><span>FastAPI</span><span>Streamlit</span><span>Render</span></div></a>
+<a class="card" href="https://github.com/AbuHurer/SkillBridge" target="_blank" rel="noopener"><h3>SkillBridge</h3><p>Vocational training management API with JWT auth, bcrypt, role-based access across 5 roles, a dual-token flow for sensitive endpoints, and 8 pytest tests. Live on Render.</p><div class="chips"><span>FastAPI</span><span>SQL</span><span>JWT</span><span>pytest</span></div></a>
+<a class="card" href="https://github.com/Deeksha1054/Batch-4-2025-26-Major-Project" target="_blank" rel="noopener"><h3>RetinalAI</h3><p>Clinical diagnostic software using a PyTorch ResNet and DenseNet ensemble with 88% success detecting retinal features, delivered via role-based Django portals and live in clinical use.</p><div class="chips"><span>PyTorch</span><span>CNN</span><span>Django</span></div></a>
+</div>
+<div class="row"><a class="btn" href="https://github.com/AbuHurer" target="_blank" rel="noopener">All projects on GitHub</a></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="lead">I communicate clearly, negotiate and sell with confidence, and write the code that backs it up. That lets me understand a client’s problem, build the solution and present it.</p>
+<div class="grid">
+<div class="card"><h3>Sales &amp; Communication</h3><div class="chips"><span>B2B/B2C Sales</span><span>Lead Qualification</span><span>Negotiation</span><span>Credit &amp; Payments</span><span>Procurement</span><span>Client Retention</span><span>Stakeholder Communication</span></div></div>
+<div class="card"><h3>Business Tools &amp; Analytics</h3><div class="chips"><span>CRM Pipelines</span><span>Lead Management</span><span>Forecasting</span><span>Excel</span><span>Power BI</span><span>Tableau</span><span>PowerPoint Decks</span><span>SQL</span></div></div>
+<div class="card"><h3>Languages &amp; Core</h3><div class="chips"><span>Python</span><span>SQL</span><span>C</span><span>HTML/CSS</span><span>DSA</span><span>OOP</span></div></div>
+<div class="card"><h3>Backend &amp; MLOps</h3><div class="chips"><span>FastAPI</span><span>Django</span><span>Flask</span><span>REST</span><span>JWT/RBAC</span><span>pytest</span><span>Docker</span><span>Git</span><span>MLflow</span><span>W&amp;B</span><span>ONNX</span><span>gRPC</span></div></div>
+<div class="card"><h3>AI/ML &amp; Data</h3><div class="chips"><span>PyTorch</span><span>Keras</span><span>Scikit-learn</span><span>OpenCV</span><span>NumPy</span><span>Pandas</span><span>CNNs</span><span>NLP</span><span>GenAI</span></div></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let’s work together</h2>
+<p style="color:var(--mut);margin-bottom:24px">Open to software, machine learning, IT sales and business development roles.</p>
+<div class="row" style="margin-top:0">
+<a class="btn p" href="mailto:mohammedabuhurer@gmail.com">Email me</a>
+<a class="btn" href="https://linkedin.com/in/mohammed-abu-hurer" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/AbuHurer" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="tel:+971505789805">+971 50 578 9805</a>
+</div>
+</section>
+</main>
+<footer><div class="w">© 2026 Mohammed Abu Hurer · Dubai, UAE</div></footer>
+
+<script>
+var r=document.documentElement,b=document.getElementById('t'),s;
+try{s=localStorage.getItem('theme')}catch(e){}
+if(!s)s=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+function a(m){r.dataset.theme=m;b.textContent=m==='dark'?'Light':'Dark';try{localStorage.setItem('theme',m)}catch(e){}}
+a(s);
+b.onclick=function(){a(r.dataset.theme==='dark'?'light':'dark')};
+</script>
+<script>
+(function(){var c=document.getElementById('nn'),x=c.getContext('2d'),r=document.documentElement,L=[4,6,6,3],N,P=[],W,H,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function build(){var d=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);N=L.map(function(n,i){return Array.from({length:n},function(_,j){return{x:W*(.06+.88*i/(L.length-1)),y:H*(j+1)/(n+1)}})})}
+function spawn(p){p.i=Math.floor(Math.random()*(L.length-1));p.a=Math.floor(Math.random()*L[p.i]);p.b=Math.floor(Math.random()*L[p.i+1]);p.t=0;return p}
+for(var k=0;k<26;k++){spawn(P[k]={});P[k].t=Math.random()}
+function draw(){var g=getComputedStyle(r).getPropertyValue('--rgb'),f=function(a){return'rgba('+g+','+a+')'};x.clearRect(0,0,W,H);x.lineWidth=1;x.strokeStyle=f(.14);
+N.forEach(function(l,i){if(i)N[i-1].forEach(function(a){l.forEach(function(b){x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()})})});
+P.forEach(function(p){if((p.t+=.006)>1)spawn(p);var a=N[p.i][p.a],b=N[p.i+1][p.b];x.fillStyle=f(.95);x.beginPath();x.arc(a.x+(b.x-a.x)*p.t,a.y+(b.y-a.y)*p.t,3,0,6.3);x.fill()});
+x.fillStyle=f(.55);N.forEach(function(l){l.forEach(function(n){x.beginPath();x.arc(n.x,n.y,5,0,6.3);x.fill()})});
+if(!rm)requestAnimationFrame(draw)}
+build();draw();addEventListener('resize',function(){build();rm&&draw()});rm&&document.getElementById('t').addEventListener('click',draw)})();
+</script>
+</body>
+</html>
